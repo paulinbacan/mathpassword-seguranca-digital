@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathPassword | Segurança Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🔐 MathPassword</h1>
+        <p>Segurança Digital utilizando Matemática</p>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <h2>Crie uma senha segura!</h2>
+            <p>
+                Utilize a Matemática para criar senhas mais fortes
+                e proteger suas informações digitais.
+            </p>
+        </section>
+
+        <section class="generator">
+
+            <h2>Gerador de Senhas</h2>
+
+            <label for="tamanho">Tamanho da senha:</label>
+
+            <input
+                type="number"
+                id="tamanho"
+                min="4"
+                max="64"
+                value="12"
+            >
+
+            <div class="options">
+                <label>
+                    <input type="checkbox" id="maiusculas" checked>
+                    Letras maiúsculas
+                </label>
+
+                <label>
+                    <input type="checkbox" id="minusculas" checked>
+                    Letras minúsculas
+                </label>
+
+                <label>
+                    <input type="checkbox" id="numeros" checked>
+                    Números
+                </label>
+
+                <label>
+                    <input type="checkbox" id="simbolos" checked>
+                    Símbolos especiais
+                </label>
+            </div>
+
+            <button onclick="gerarSenha()">
+                Gerar Senha
+            </button>
+
+            <div class="result">
+                <input
+                    type="text"
+                    id="senha"
+                    placeholder="Sua senha aparecerá aqui"
+                    readonly
+                >
+
+                <button onclick="copiarSenha()">
+                    Copiar
+                </button>
+            </div>
+
+            <div class="security">
+                <h3>Nível de segurança</h3>
+
+                <div class="progress">
+                    <div id="barra"></div>
+                </div>
+
+                <p id="nivel">Aguardando senha...</p>
+                <p id="entropia">Entropia: -- bits</p>
+            </div>
+
+        </section>
+
+        <section class="math">
+            <h2>🧮 A Matemática por trás das senhas</h2>
+
+            <p>
+                A segurança de uma senha depende da quantidade
+                de combinações possíveis.
+            </p>
+
+            <div class="formula">
+                <h3>Fórmula matemática</h3>
+
+                <p><strong>C = Aⁿ</strong></p>
+
+                <p>
+                    A = quantidade de caracteres disponíveis
+                </p>
+
+                <p>
+                    n = quantidade de caracteres da senha
+                </p>
+
+                <p>
+                    C = total de combinações possíveis
+                </p>
+            </div>
+
+            <div class="formula">
+                <h3>Exemplo prático</h3>
+
+                <p>
+                    Uma senha de 4 caracteres utilizando
+                    10 números possui:
+                </p>
+
+                <p><strong>10⁴ = 10.000 combinações</strong></p>
+
+                <p>
+                    Quanto maior a senha e a variedade de
+                    caracteres, maior será o número de combinações.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto Educacional | Segurança Digital © 2026</p>
+        <p>Desenvolvido com HTML, CSS e JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
